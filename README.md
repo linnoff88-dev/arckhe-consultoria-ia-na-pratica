@@ -1,23 +1,12 @@
-# Consultoria de IA na prêÂ¡tica: como atuar em 2027 como consultor e mentor
+[![arckhe-consultoria-ia-na-pratica — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-consultoria-ia-na-pratica/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+# Consultoria de IA na prática: como atuar em 2027 como consultor e mentor
 
+Vídeo explicativo com avatar e voz do Nei Maldaner (ARCKHÉ AI), produzido com o [Explicavideos v2](https://linnoff88-dev.github.io/arckhe-consultoria-ia-na-pratica/guia/).
 
-VêÂ­deo explicativo com avatar e voz do Nei Maldaner (ARCKHê AI), produzido com o [Explicavideos v2](https://linnoff88-dev.github.io/
-
-**Assistir:** https://linnoff88-dev.github.io/
+**Assistir:** https://linnoff88-dev.github.io/arckhe-consultoria-ia-na-pratica/videos/
 
 - `roteiro/pt.json`: fala e cenas
 - Publicador: `scripts/publica.py` do repo [gestor-de-agentes](https://github.com/linnoff88-dev/gestor-de-agentes)
 
-ConteêÂºdo aberto e gratuito. Para continuar: [êÂ¡rea Consultoria de IA](https://eventos.ARCKHê.pro/consultoria-ia/) êÂ· [GestêÂ£o de Agentes ê¢â¬â os 7 princêÂ­pios](https://linnoff88-dev.github.io/ êÂ· [GestêÂ£o de IA e Agentes](https://eventos.ARCKHê.pro/gestao-ia/).
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+Conteúdo aberto e gratuito. Para continuar: [área Consultoria de IA](https://linnoff88-dev.github.io/arckhe-consultoria-ia-na-pratica/consultoria-ia/) · [Gestão de Agentes — os 7 princípios](https://linnoff88-dev.github.io/arckhe-consultoria-ia-na-pratica/curso-7pa/) · [Gestão de IA e Agentes](https://linnoff88-dev.github.io/arckhe-consultoria-ia-na-pratica/gestao-ia/).
